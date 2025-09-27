@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Imposter — Diskussionsspiel</title>
+    <style>
+      body{font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; padding:0; display:flex; align-items:center; justify-content:center; min-height:100vh; background:#f6f8fa;}
+      .card{width:960px; max-width:95%; background:white; padding:20px;border-radius:12px; box-shadow:0 6px 24px rgba(30,40,50,0.08);}
+      header{display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;}
+      .players{display:flex; gap:8px; flex-wrap:wrap; margin-top:8px;}
+      .player{background:#eef2ff; padding:6px 10px; border-radius:8px;}
+      .question{background:#fff8e1; padding:12px; border-radius:8px; margin:10px 0;}
+      button{padding:8px 12px; border-radius:8px; border:0; background:#2563eb; color:white; cursor:pointer;}
+      .muted{color:#6b7280;}
+      .grid{display:grid; grid-template-columns:1fr 320px; gap:16px;}
+      @media(max-width:880px){ .grid{grid-template-columns:1fr} }
+    </style>
+  </head>
+  <body>
+    <div id="app" class="card"></div>
+    <script type="module" src="./src/main.jsx"></script>
+  </body>
+</html>
